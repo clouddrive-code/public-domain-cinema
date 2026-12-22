@@ -1,42 +1,45 @@
 # 拾光影殿 · Public Domain Cinema
 
-一座永不落幕的公共领域电影院：在线欣赏诺斯费拉图、大都会、将军号等公版经典，内容自动同步 Internet Archive，每次造访皆有新意。单文件、零后端。
+[简体中文](README.zh-CN.md)
 
-> 📸 界面截图待补充（screenshot placeholder）——部署后将首页截图放入 `docs/screenshots/` 并在此引用。
+🌐 **Live demo:** https://videos.loc.cc/
+An ever-open public-domain cinema: watch Nosferatu, Metropolis, The General and other public-domain classics, auto-synced from Internet Archive. Single file, zero backend.
 
-## 功能
+> 📸 Screenshot placeholder — add homepage screenshots under `docs/screenshots/` after deploying.
 
-- 今日放映自动策展 + 每日自动生长的公版片库
-- 影史上的今天、世纪长廊（电影第一百年）、冷知识放映机
-- 公版年份计算器：判断作品版权是否届满
-- 键盘快捷键、单文件 index.html，零构建、零后端
+## Features
 
-## 一键部署
+- Daily auto-curated screening + a public-domain library that grows every day
+- On-this-day in film history, a century-of-cinema gallery, trivia projector
+- Public-domain year calculator for copyright expiry
+- Keyboard shortcuts; single index.html, zero build, zero backend
+
+## One-click deploy
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/clouddrive-code/public-domain-cinema)
 
-点击按钮，Cloudflare 会把仓库复制到你的 GitHub 账号并部署为静态站点（`wrangler.jsonc` 已配置 Workers 静态资源）。部署完成后在 Cloudflare 控制台绑定自己的域名即可。
+Cloudflare copies this repo to your GitHub account and deploys it as a static site (`wrangler.jsonc` configures Workers static assets). Add your custom domain afterwards in the Cloudflare dashboard.
 
-## 手动部署（Cloudflare Pages）
+## Manual deploy (Cloudflare Pages)
 
-1. Fork / 下载本仓库；
-2. Cloudflare 控制台 → Workers & Pages → 创建 Pages 项目 → 连接 Git 仓库（或直接上传）；
-3. 构建命令留空，输出目录填 `/`（根目录即 `index.html`）；
-4. 部署完成，绑定自定义域名（可选）。
+1. Fork / download this repo;
+2. Cloudflare dashboard → Workers & Pages → Create Pages project → connect the Git repo (or direct upload);
+3. No build command; output directory `/` (root contains `index.html`);
+4. Deploy, then optionally bind a custom domain.
 
-本地预览：`npx wrangler dev` 或任意静态服务器打开 `index.html`。
+Local preview: `npx wrangler dev` or open `index.html` with any static server.
 
-## 数据与致谢
+## Data & acknowledgements
 
-内容来源：[Internet Archive](https://archive.org) 公共领域影像典藏。影片为公共领域作品，版权状态可能因地区而异，商用前请自行核对。
+Content: [Internet Archive](https://archive.org) public-domain film collection. Copyright status may vary by jurisdiction — verify before commercial use.
 
-感谢 Cloudflare Pages / Workers 提供静态托管。
+Thanks to Cloudflare Pages / Workers for static hosting.
 
-## 联系与赞助
+## Contact & sponsorship
 
-- **联系开发者**：[alexkunde2001@outlook.com](mailto:alexkunde2001@outlook.com)
+- **Developer contact**：[alexkunde2001@outlook.com](mailto:alexkunde2001@outlook.com)
 
-| 网络 | 地址 |
+| Network | Address |
 | --- | --- |
 | Ethereum | `0xab6a74B217D0F1A35c46dcfa5298cE0edB8676dD` |
 | Polygon | `0xab6a74B217D0F1A35c46dcfa5298cE0edB8676dD` |
@@ -44,6 +47,6 @@
 | Solana | `37zrfoYkB6RLjmKHdvgHhZmRQs62NCiTq6gnHdPhCGy6` |
 | Tron | `TUgimJHWz7bpVF9J8wha7n6QtQD3TsioY1` |
 
-## 许可证
+## License
 
-MIT，见 [LICENSE](LICENSE)。第三方内容版权见上文数据来源说明。
+MIT, see [LICENSE](LICENSE). Third-party content rights are noted above.
