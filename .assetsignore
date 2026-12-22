@@ -1,0 +1,11 @@
+README.md
+README.en.md
+LICENSE
+CHANGELOG.md
+SECURITY.md
+CONTRIBUTING.md
+wrangler.jsonc
+.gitignore
+.assetsignore
+docs/
+.github/

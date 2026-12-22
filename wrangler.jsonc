@@ -1,0 +1,8 @@
+{
+  // Workers static assets: serves index.html from repo root.
+  "name": "public-domain-cinema",
+  "compatibility_date": "2025-04-01",
+  "assets": {
+    "directory": "."
+  }
+}
